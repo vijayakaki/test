@@ -2,6 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 # Updated on July 28th
 # This is a simple calculator application 
+# Version 1.0
 class Calculator:
     def __init__(self, root):
         self.root = root
