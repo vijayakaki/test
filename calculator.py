@@ -4,6 +4,7 @@ from tkinter import messagebox
 # This is a simple calculator application 
 # Version 1.0
 #Author: Vijaya
+# Date: July 28th, 2024
 class Calculator:
     def __init__(self, root):
         self.root = root
